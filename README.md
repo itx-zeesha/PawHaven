@@ -23,7 +23,7 @@ A modern and responsive pet care website built using HTML, CSS, and JavaScript.
 
 ## 🚀 Live Demo
 
-👉 **https://paw-haven-gules.vercel.app/**
+👉 **[View Live Website](https://paw-haven-9pjm.vercel.app/)**
 
 ## 👨‍💻 Author
 
