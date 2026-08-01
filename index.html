@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PawHaven · Premium Pet Care</title>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!--navbar-->
+<nav class="navbar">
+  <div class="container nav-container">
+    <div class="logo">🐾Paw<span>Haven</span></div>
+    
+    <input type="checkbox" id="menu-toggle" />
+    <label for="menu-toggle" class="hamburger">
+      <i class="fas fa-bars"></i>
+    </label>
+
+    <ul class="nav-links">
+  <li><a href="#home">Home</a></li>
+  <li><a href="#services">Services</a></li>
+  <li><a href="#about">About</a></li>
+  <li><a href="#gallery">Gallery</a></li> 
+  <li><a href="#contact">Contact</a></li>
+  <li><a href="#" class="btn btn-primary btn-nav">Book Appointment</a></li>
+</ul>
+  </div>
+</nav>
+
+<!--hero-->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <span class="badge">
+        <i class="fas fa-paw"></i> Trusted by 1,500+ Pet Parents
+      </span>
+      <h1>Where Happy Pets <br />Live Their <span class="highlight">Best Life.</span></h1>
+      <p class="hero-desc">
+        Premium grooming, expert veterinary care, pet adoption, luxury boarding 
+        and personalized wellness services — everything your furry friend deserves.
+      </p>
+      <div class="hero-buttons">
+        <a href="#" class="btn btn-primary">Book Appointment →</a>
+        <a href="#" class="btn btn-outline">Explore Services</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">4.9 <i class="fas fa-star"></i></span>
+          <span class="stat-label">(1200+ Reviews)</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">1500+</span>
+          <span class="stat-label">Happy Pets Trust Us</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">35+</span>
+          <span class="stat-label">Expert Vets</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="images/HeroDog.jpg"  alt="Happy pets" />
+    </div>
+  </div>
+</section>
+
+<!-- trust -->
+<section class="trusted">
+  <div class="container">
+    <div class="trusted-grid">
+      <div class="trusted-item">
+        <i class="fas fa-paw"></i>
+        <span>1500+ Happy Pets</span>
+      </div>
+      <div class="trusted-item">
+        <i class="fas fa-clock"></i>
+        <span>10+ Years Experience</span>
+      </div>
+      <div class="trusted-item">
+        <i class="fas fa-user-md"></i>
+        <span>35+ Expert Vets</span>
+      </div>
+      <div class="trusted-item">
+        <i class="fas fa-star"></i>
+        <span>4.9 Customer Rating</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- service -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="section-header">
+      <span class="badge">Our Services</span>
+      <h2 class="section-title">Premium <span class="highlight">Services</span></h2>
+      <p class="section-sub">Everything your pet needs, from grooming to wellness.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-cut"></i></div>
+        <h4>Premium Grooming</h4>
+        <p>Pamper your pet with expert styling and spa treatments.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-heartbeat"></i></div>
+        <h4>Veterinary Care</h4>
+        <p>Compassionate care, checkups, and emergency services.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-home"></i></div>
+        <h4>Luxury Boarding</h4>
+        <p>Comfortable stay with playtime and personalized attention.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-leaf"></i></div>
+        <h4>Wellness Plans</h4>
+        <p>Personalized nutrition, fitness, and health programs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--  about  -->
+<section class="section about-adoption" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-content">
+        <span class="badge">About Us</span>
+        <h2 class="section-title">Where <span class="highlight">Love</span> Meets Care</h2>
+        <p>PawHaven was founded to give every pet a happy, healthy life. Our team of experts and volunteers share one mission: to nurture the bond between pets and their families.</p>
+        <div class="about-features">
+          <div><i class="fas fa-check-circle"></i> Certified Professionals</div>
+          <div><i class="fas fa-check-circle"></i> 24/7 Emergency Care</div>
+          <div><i class="fas fa-check-circle"></i> Safe & Loving Environment</div>
+        </div>
+        <a href="#" class="btn btn-primary">Learn More →</a>
+      </div>
+      <div class="adoption-card" id="adoption" style="background-image: url('images/adopt.webp'); background-size: cover; background-position: center; color: #fff;">
+  <div style="background: rgba(0,0,0,0.4); padding: 30px; border-radius: 20px;">
+    <div class="adoption-icon">🐾</div>
+    <h3>Pet Adoption</h3>
+    <p>Find your new best friend. Every pet deserves a loving home.</p>
+    <a href="#" class="btn btn-primary">Adopt Now →</a>
+  </div>
+</div>
+      
+  </div>
+</section>
+
+<!-- success  -->
+<section class="success-counter">
+  <div class="container">
+    <div class="counter-grid">
+      <div class="counter-item">
+        <span class="counter-number" data-count="1500">1500+</span>
+        <span class="counter-label">Happy Pets</span>
+      </div>
+      <div class="counter-item">
+        <span class="counter-number" data-count="10">10+</span>
+        <span class="counter-label">Years Experience</span>
+      </div>
+      <div class="counter-item">
+        <span class="counter-number" data-count="35">35+</span>
+        <span class="counter-label">Expert Vets</span>
+      </div>
+      <div class="counter-item">
+        <span class="counter-number" data-count="4.9">4.9</span>
+        <span class="counter-label">Customer Rating</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- gallery  -->
+<section class="section gallery" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <span class="badge">Gallery</span>
+      <h2 class="section-title">Happy <span class="highlight">Moments</span></h2>
+      <p class="section-sub">Beautiful memories from our PawHaven family.</p>
+    </div>
+    <div class="gallery-grid">
+    <div class="gallery-item">
+    <img src="images/gallery1.avif" alt="Pet 1" style="width:100%;height:100%;object-fit:cover;border-radius:24px;" />
+</div>
+<div class="gallery-item">
+    <img src="images/gallery2.avif" alt="Pet 2" style="width:100%;height:100%;object-fit:cover;border-radius:24px;" />
+</div>
+<div class="gallery-item">
+    <img src="images/gallery3.avif" alt="Pet 3" style="width:100%;height:100%;object-fit:cover;border-radius:24px;" />
+</div>
+<div class="gallery-item">
+    <img src="images/gallery3.jpeg" alt="Pet 4" style="width:100%;height:100%;object-fit:cover;border-radius:24px;" />
+</div>
+<div class="gallery-item">
+    <img src="images/gallery5.jpg" alt="Pet 5" style="width:100%;height:100%;object-fit:cover;border-radius:24px;" />
+</div>
+<div class="gallery-item">
+    <img src="images/gallery6.webp" alt="Pet 6" style="width:100%;height:100%;object-fit:cover;border-radius:24px;" />
+</div>
+  </div>
+</section>
+
+<!-- reviews -->
+<section class="section testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <span class="badge">Reviews</span>
+      <h2 class="section-title">What <span class="highlight">Pet Parents</span> Say</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p>"PawHaven took such good care of my golden retriever. The grooming was top notch and the staff truly loves animals."</p>
+        <div class="testimonial-author">
+          <strong>Amna S.</strong>
+          <span>Golden Retriever Parent</span>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p>"Adopted our kitten here. The process was smooth and loving. Highly recommend to anyone looking for a new family member."</p>
+        <div class="testimonial-author">
+          <strong>Maryam A.</strong>
+          <span>Cat Parent</span>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p>"Boarding made our trip stress-free. Our pup didn't want to leave! The play areas are amazing."</p>
+        <div class="testimonial-author">
+          <strong>Ishrat U.</strong>
+          <span>Dog Parent</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--FAQ -->
+<section class="section faq" id="faq">
+  <div class="container">
+    <div class="section-header">
+      <span class="badge">FAQ</span>
+      <h2 class="section-title">Frequently Asked <span class="highlight">Questions</span></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-question">
+          <h4>What services do you offer?</h4>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>We offer premium grooming, expert veterinary care, pet adoption services, luxury boarding facilities, and personalized wellness plans for your pets.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <h4>How do I book an appointment?</h4>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>You can book an appointment by clicking the "Book Appointment" button on our website or by calling us directly at +91 89330 06408.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <h4>Is PawHaven open on weekends?</h4>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Yes! PawHaven is open 7 days a week from 8:00 AM to 8:00 PM for all your pet care needs.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <h4>Do you offer emergency care?</h4>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Yes, we provide 24/7 emergency veterinary care. Please call our emergency hotline for immediate assistance.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- contact-->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <span class="badge">Contact Us</span>
+        <h2 class="section-title">Get in <span class="highlight">Touch</span></h2>
+        <p>We'd love to hear from you. Reach out to us anytime.</p>
+        <div class="contact-details">
+          <div><i class="fas fa-phone"></i> +92 345 6789012</div>
+          <div><i class="fas fa-envelope"></i> pawhaven@gmail.com</div>
+          <div><i class="fas fa-map-marker-alt"></i> Gujrat Punjab, Pakistan</div>
+        </div>
+      </div>
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">🐾Paw<span>Haven</span></div>
+        <p>Premium pet care with love &amp; expertise. Trusted by thousands of pet parents.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#adoption">Adoption</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">Grooming</a></li>
+          <li><a href="#">Veterinary</a></li>
+          <li><a href="#">Boarding</a></li>
+          <li><a href="#">Wellness</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Stay Updated</h4>
+        <p>Subscribe to our newsletter for pet care tips.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email" />
+          <button type="submit"><i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 PawHaven. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
