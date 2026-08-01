@@ -7,6 +7,7 @@ A modern and responsive pet care website built using HTML, CSS, and JavaScript.
 <p align="center">
   <img src="images/homepage.png" width="900">
 </p>
+
 ## ✨ Features
 
 - Responsive Design
